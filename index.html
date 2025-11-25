@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧家庭儀表板</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="dashboard-header">
+            <h1>智慧家庭儀表板</h1>
+        </header>
+        <main class="dashboard-main">
+            <section class="appliance-status">
+                <h2>家電狀態</h2>
+                <ul>
+                    <li>冷氣：<span id="ac-status">關閉</span></li>
+                    <li>燈：<span id="light-status">開啟</span></li>
+                    <li>電視：<span id="tv-status">關閉</span></li>
+                    <li>冰箱：<span id="fridge-status">開啟</span></li>
+                </ul>
+            </section>
+            <section class="electricity-usage">
+                <h2>用電量</h2>
+                <div class="usage-toggle">
+                    <button id="weekly-usage">本週</button>
+                    <button id="monthly-usage">本月</button>
+                </div>
+                <div id="usage-chart"></div>
+            </section>
+            <section class="peak-usage">
+                <h2>最高用電時段</h2>
+                <p id="peak-usage-time">下午 2:00 - 3:00</p>
+            </section>
+            <section class="highest-appliance">
+                <h2>目前耗電量最高的家電</h2>
+                <p id="highest-appliance">冷氣</p>
+            </section>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
